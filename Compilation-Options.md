@@ -1,4 +1,3 @@
-# Compilation Options
 This section details the various options that can be used when compiling a program with Juicy.
 Specifiers take an argument, flags take no argument and act as a switch to 
 activate some functionality.
