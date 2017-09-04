@@ -8,7 +8,7 @@ view [juicy.pl](/GordianNaught/Juicy/blob/master/juicy.pl).
 Every option has both a long name proceeded by `--` and a short name 
 proceeded by `-`. Both names are detailed here.
 
-## Specifiers
+# Specifiers
 
 * `-o` or `--output-file`
   * this specifies the name for the produced executable
@@ -21,7 +21,7 @@ using this specifier
   * this allows you to specify the assembler used on the assembly output
 by the compiler to make the executable
   * the default value is `gcc`
-## Flags
+# Flags
 * `-v` or `--verbose`
   * this flag makes the compiler output a lot of verbose information 
 about what it is doing
