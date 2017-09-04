@@ -7,8 +7,8 @@ has an inherent memory overhead.
 For many uses of recursion, there need not be an overhead associated with 
 this recursion, because it can be removed with _tail call elimination_.
 
-Juicy does _tail call elimination_. As such there is no memory overhead to 
-many uses of recursion.
+Juicy does _tail call elimination_. As such there is no memory overhead  
+associated with many uses of recursion.
 
 Not all forms of recursion are amenable to this optimization.
 If a recursive call is used to generate the value returned from a function 
