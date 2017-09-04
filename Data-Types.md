@@ -1,4 +1,4 @@
-Currently Juicy supports 3 data types intrinsicly: `int`, `bool`, `ascii`, and `byte`.
+Currently Juicy supports 4 data types intrinsicly: `int`, `bool`, `ascii`, and `byte`.
 
 The planned intrinsic types are `int`, `bool`, `ascii`, `byte`, `float`, and `utf32`.
 
@@ -6,6 +6,12 @@ The planned intrinsic types are `int`, `bool`, `ascii`, `byte`, `float`, and `ut
   * 64 bit signed integer type
 * float
   * 64 bit floating point value
+* bool
+  * value signifying true or false
+  * currently 64 bit on a register
+  * plan to pack them to 1 bit each in vectors
+  * size on the register really doesn't matter 
+as all values are passed on registers anyways
 * utf32
   * 32 bit unicode code point
 * ascii
