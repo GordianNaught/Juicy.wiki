@@ -1,4 +1,5 @@
 Currently Juicy supports 3 data types intrinsicly: `int`, `bool`, `ascii`, and `byte`.
+
 The planned intrinsic types are `int`, `bool`, `ascii`, `byte`, `float`, and `utf32`.
 
 * int
